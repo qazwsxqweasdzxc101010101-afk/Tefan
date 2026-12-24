@@ -1,0 +1,6 @@
+{
+  "name": "ป.6/1 Quest",
+  "description": "เลือกตัวละครนักเรียนชั้น ป.6/1 สำรวจห้องเรียน และเล่นมินิเกมตอบคำถามความรู้รอบตัว ป.6 — ให้ ป. 6/1 by Tefan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
